@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1de7ff"/>
+      <stop offset="100%" stop-color="#2665ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#071223"/>
+  <text x="32" y="30" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="22" fill="white" text-anchor="middle" dominant-baseline="middle" letter-spacing="-0.5">SG</text>
+  <rect x="14" y="42" width="36" height="4" rx="2" fill="url(#g)"/>
+  <text x="32" y="56" font-family="Arial, sans-serif" font-weight="700" font-size="6.5" fill="#94a3b8" text-anchor="middle" dominant-baseline="middle" letter-spacing="1">ENGG</text>
+</svg>

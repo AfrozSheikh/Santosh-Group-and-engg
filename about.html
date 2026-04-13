@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -23,8 +23,8 @@
             brand: '0 20px 45px rgba(38, 101, 255, 0.35)'
           },
           fontFamily: {
-            heading: ['Rajdhani', 'sans-serif'],
-            body: ['Plus Jakarta Sans', 'sans-serif']
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Poppins', 'sans-serif']
           }
         }
       }
@@ -32,7 +32,9 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -49,8 +51,6 @@
       <nav class="hidden items-center gap-6 text-sm lg:flex">
         <a class="nav-link" data-nav href="index.html">Home</a>
         <a class="nav-link" data-nav href="about.html">About</a>
-        <a class="nav-link" data-nav href="services.html">Services</a>
-        <a class="nav-link" data-nav href="projects.html">Projects</a>
         <a class="nav-link" data-nav href="testimonials.html">Testimonials</a>
         <a class="nav-link" data-nav href="contact.html">Contact</a>
       </nav>
@@ -71,8 +71,6 @@
       <div class="mx-auto max-w-7xl px-4 py-3 sm:px-6">
         <a class="mobile-link" data-nav href="index.html">Home</a>
         <a class="mobile-link" data-nav href="about.html">About</a>
-        <a class="mobile-link" data-nav href="services.html">Services</a>
-        <a class="mobile-link" data-nav href="projects.html">Projects</a>
         <a class="mobile-link" data-nav href="testimonials.html">Testimonials</a>
         <a class="mobile-link" data-nav href="contact.html">Contact</a>
       </div>
@@ -80,16 +78,18 @@
   </header>
 
   <main>
+    <!-- HERO -->
     <section class="brand-grid relative overflow-hidden py-20 text-white">
       <span class="hero-orb one"></span>
       <span class="hero-orb two"></span>
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <p class="reveal text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">About Santosh Group and Engineering</p>
-        <h1 class="reveal delay-1 mt-4 max-w-3xl font-heading text-4xl font-bold leading-tight sm:text-5xl">Engineered by Experience, Delivered With Accountability</h1>
-        <p class="reveal delay-2 mt-5 max-w-3xl text-base text-slate-200 sm:text-lg">From design office to installation teams, we operate as one integrated execution partner for electrical and automation projects across India.</p>
+        <h1 class="reveal delay-1 mt-4 max-w-3xl font-heading text-4xl font-bold leading-tight sm:text-5xl">One Group. Three Divisions. Built for India's Industry.</h1>
+        <p class="reveal delay-2 mt-5 max-w-3xl text-base text-slate-200 sm:text-lg">Santosh Group operates as a single integrated partner delivering Electrical, Fabrication, and Civil solutions with technical depth, clear communication, and full on-site ownership.</p>
       </div>
     </section>
 
+    <!-- OUR STORY -->
     <section class="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-center lg:px-8">
       <div class="reveal">
         <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?w=900&auto=format&fit=crop" alt="Industrial engineering facility" class="h-full min-h-[22rem] w-full rounded-3xl object-cover shadow-soft">
@@ -97,8 +97,8 @@
       <div class="reveal delay-1">
         <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Our Story</p>
         <h2 class="mt-3 font-heading text-4xl font-bold text-slate-900">A Reliable Partner Since 2020</h2>
-        <p class="mt-4 text-sm leading-7 text-slate-600">Santosh Group and Engineering started with a clear goal: provide dependable electrical and civil execution with technical depth, clear communication, and on-site ownership. Today, we deliver control panels, industrial automation systems, and turnkey electrical infrastructure for private and public sector clients.</p>
-        <p class="mt-4 text-sm leading-7 text-slate-600">Our teams handle feasibility, drawings, manufacturing, installation, testing, and post-deployment support so clients can move from concept to operation with confidence.</p>
+        <p class="mt-4 text-sm leading-7 text-slate-600">Founded in 2020, Santosh Group and Engineering was built on a single principle — be accountable at every stage. From small wiring jobs to full-scale turnkey electrical and civil infrastructure, we grew by earning repeat business through precision and dependability.</p>
+        <p class="mt-4 text-sm leading-7 text-slate-600">Today our three focused divisions — Electrical, Fabrication, and Civil — work as one team to deliver integrated execution for industrial, commercial, and government clients across India.</p>
         <div class="mt-6 grid grid-cols-2 gap-3 sm:gap-4">
           <div class="section-card rounded-2xl p-4"><p class="font-heading text-3xl font-bold text-brand-blue">6+</p><p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">Years Experience</p></div>
           <div class="section-card rounded-2xl p-4"><p class="font-heading text-3xl font-bold text-brand-blue">200+</p><p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">Projects Completed</p></div>
@@ -108,26 +108,92 @@
       </div>
     </section>
 
+    <!-- THREE DIVISIONS -->
+    <section class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+      <div class="reveal mb-10 text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">What We Do</p>
+        <h2 class="mt-3 font-heading text-4xl font-bold text-slate-900">Our Three Divisions</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-sm text-slate-600">Each division specializes in a focused domain, led by experienced technical teams — all coordinated under one roof for seamless delivery.</p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+
+        <!-- ELECTRICAL -->
+        <a href="electrical.html" class="division-card reveal">
+          <div class="div-top-bar elec-bar"></div>
+          <div class="p-7">
+            <span class="div-section-tag elec-chip">Division 01</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">Electrical</h3>
+            <p class="mt-3 text-sm text-slate-600">Panel manufacturing, industrial wiring, automation systems, PLC/SCADA integration, and government electrical works across India.</p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-500">
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-blue flex-shrink-0"></span>MCC, VFD, APFC, LT Panels</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-blue flex-shrink-0"></span>PLC / SCADA / HMI Systems</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-blue flex-shrink-0"></span>Government Tender Execution</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-blue flex-shrink-0"></span>CCTV and Cable Laying Works</li>
+            </ul>
+            <p class="mt-6 text-xs font-semibold elec-label">View Division &rarr;</p>
+          </div>
+        </a>
+
+        <!-- FABRICATION -->
+        <a href="fabrication.html" class="division-card reveal delay-1">
+          <div class="div-top-bar fab-bar"></div>
+          <div class="p-7">
+            <span class="div-section-tag fab-chip">Division 02</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">Fabrication</h3>
+            <p class="mt-3 text-sm text-slate-600">Sheet metal fabrication, welding, CNC bending, cable trays, steel enclosures, panel bodies, and powder coating for industrial use.</p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-500">
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-orange-500 flex-shrink-0"></span>Cable Trays and Enclosures</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-orange-500 flex-shrink-0"></span>MIG / TIG Welding</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-orange-500 flex-shrink-0"></span>CNC Bending and Cutting</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-orange-500 flex-shrink-0"></span>Powder Coating and Painting</li>
+            </ul>
+            <p class="mt-6 text-xs font-semibold fab-label">View Division &rarr;</p>
+          </div>
+        </a>
+
+        <!-- CIVIL -->
+        <a href="civil.html" class="division-card reveal delay-2">
+          <div class="div-top-bar civil-bar"></div>
+          <div class="p-7">
+            <span class="div-section-tag civil-chip">Division 03</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">Civil</h3>
+            <p class="mt-3 text-sm text-slate-600">Industrial construction, commercial buildings, infrastructure projects, renovation works, and government civil contracts across India.</p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-500">
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-green-600 flex-shrink-0"></span>Industrial Sheds and Buildings</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-green-600 flex-shrink-0"></span>Roads, Walls, RCC Works</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-green-600 flex-shrink-0"></span>Government Infrastructure</li>
+              <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-green-600 flex-shrink-0"></span>Renovation and Interiors</li>
+            </ul>
+            <p class="mt-6 text-xs font-semibold civil-label">View Division &rarr;</p>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- MISSION / VISION / VALUES -->
     <section class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
       <div class="grid gap-6 md:grid-cols-3">
         <article class="section-card hover-lift reveal rounded-3xl p-6">
           <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Mission</p>
           <h3 class="mt-2 font-heading text-3xl font-bold text-slate-900">Precision Execution</h3>
-          <p class="mt-3 text-sm text-slate-600">Deliver robust electrical and automation systems that perform reliably in demanding industrial conditions.</p>
+          <p class="mt-3 text-sm text-slate-600">Deliver robust electrical, fabrication, and civil solutions that perform reliably across the most demanding industrial and infrastructure conditions.</p>
         </article>
         <article class="section-card hover-lift reveal delay-1 rounded-3xl p-6">
           <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Vision</p>
           <h3 class="mt-2 font-heading text-3xl font-bold text-slate-900">Trusted National Partner</h3>
-          <p class="mt-3 text-sm text-slate-600">Become the first-choice implementation partner for quality-conscious businesses and institutions.</p>
+          <p class="mt-3 text-sm text-slate-600">Become the first-choice multi-discipline execution partner for quality-conscious businesses, contractors, and government institutions across India.</p>
         </article>
         <article class="section-card hover-lift reveal delay-2 rounded-3xl p-6">
           <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Values</p>
           <h3 class="mt-2 font-heading text-3xl font-bold text-slate-900">Safety and Integrity</h3>
-          <p class="mt-3 text-sm text-slate-600">Operate with transparent communication, disciplined standards, and strong ownership at each milestone.</p>
+          <p class="mt-3 text-sm text-slate-600">Operate with transparent communication, disciplined safety standards, and strong ownership at every project milestone — across all three divisions.</p>
         </article>
       </div>
     </section>
 
+    <!-- LEADERSHIP -->
     <section class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
       <div class="section-card reveal rounded-3xl p-8 sm:p-10">
         <div class="mb-8 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
@@ -135,30 +201,31 @@
             <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Leadership</p>
             <h2 class="font-heading text-4xl font-bold text-slate-900">Client-Focused Project Ownership</h2>
           </div>
-          <p class="max-w-xl text-sm text-slate-600">Your project is directly coordinated by experienced leadership to ensure timelines, quality, and communication stay clear.</p>
+          <p class="max-w-xl text-sm text-slate-600">Your project is directly coordinated by experienced leadership to ensure timelines, quality, and communication stay clear — whether it's an electrical panel, a steel structure, or a civil build.</p>
         </div>
         <div class="grid gap-6 md:grid-cols-2">
           <article class="rounded-3xl border border-slate-200 bg-white p-6">
             <h3 class="font-heading text-3xl font-bold text-slate-900">Mr. Santosh Awghade</h3>
             <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Managing Director</p>
-            <p class="mt-3 text-sm text-slate-600">Leads strategic planning, delivery governance, and quality discipline across all projects.</p>
+            <p class="mt-3 text-sm text-slate-600">Leads strategic planning, delivery governance, and quality discipline across all three divisions and project types.</p>
           </article>
           <article class="rounded-3xl border border-slate-200 bg-white p-6">
             <h3 class="font-heading text-3xl font-bold text-slate-900">Mr. Akash Ghadge</h3>
             <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Project Manager</p>
-            <p class="mt-3 text-sm text-slate-600">Coordinates day-to-day execution, site milestones, team deployment, and technical closeout.</p>
+            <p class="mt-3 text-sm text-slate-600">Coordinates day-to-day execution, site milestones, team deployment, and technical closeout across Electrical, Fabrication, and Civil sites.</p>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- COMPLIANCE CTA -->
     <section class="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
       <div class="cta-panel reveal rounded-3xl p-10 text-white shadow-soft">
         <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div>
             <p class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">Certifications and Compliance</p>
             <h2 class="mt-2 font-heading text-4xl font-bold">Built for Regulated Execution</h2>
-            <p class="mt-3 max-w-2xl text-sm text-slate-200">GSTIN: 27DZQPA0073M1Z3 | ESIC: 3300160570000699 | PF: PUPUN3908275000</p>
+            <p class="mt-3 max-w-2xl text-sm text-slate-200">GSTIN: 27DZQPA0073M1Z3 &nbsp;|&nbsp; ESIC: 3300160570000699 &nbsp;|&nbsp; PF: PUPUN3908275000</p>
           </div>
           <a href="contact.html" class="brand-gradient inline-flex w-fit rounded-full px-6 py-3 text-sm font-semibold text-white shadow-brand transition hover:scale-105">Start a Discussion</a>
         </div>
@@ -174,38 +241,54 @@
             <span class="logo-shell"><img src="assets/LOGO.jpeg" alt="Santosh Group and Engineering logo"></span>
             <span class="font-heading text-2xl font-bold text-white">Santosh Group</span>
           </div>
-          <p class="text-sm text-slate-400">Trusted electrical contractors and panel manufacturers serving industrial and infrastructure clients across India.</p>
+          <p class="text-sm text-slate-400">Trusted electrical, fabrication, and civil contractors serving industrial and infrastructure clients across India.</p>
           <p class="mt-3 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">GSTIN: 27DZQPA0073M1Z3</p>
+          <div class="mt-4 flex gap-3">
+            <a href="tel:+919049276371" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-slate-700 text-slate-400 hover:border-cyan-400 hover:text-cyan-300 transition" title="Call us">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            </a>
+            <a href="mailto:santoshgroup96@gmail.com" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-slate-700 text-slate-400 hover:border-cyan-400 hover:text-cyan-300 transition" title="Email us">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </a>
+          </div>
         </div>
         <div>
-          <h3 class="font-heading text-2xl font-bold text-white">Quick Links</h3>
-          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+          <h3 class="font-heading text-sm font-bold text-white uppercase tracking-[0.16em] mb-4">Divisions</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="electrical.html" class="flex items-center gap-2 transition hover:text-cyan-200"><span class="w-1.5 h-1.5 rounded-full bg-brand-blue flex-shrink-0"></span>Electrical</a></li>
+            <li><a href="fabrication.html" class="flex items-center gap-2 transition hover:text-cyan-200"><span class="w-1.5 h-1.5 rounded-full bg-orange-400 flex-shrink-0"></span>Fabrication</a></li>
+            <li><a href="civil.html" class="flex items-center gap-2 transition hover:text-cyan-200"><span class="w-1.5 h-1.5 rounded-full bg-green-500 flex-shrink-0"></span>Civil</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-heading text-sm font-bold text-white uppercase tracking-[0.16em] mb-4">Quick Links</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
             <li><a href="about.html" class="transition hover:text-cyan-200">About Us</a></li>
-            <li><a href="services.html" class="transition hover:text-cyan-200">Services</a></li>
-            <li><a href="projects.html" class="transition hover:text-cyan-200">Projects</a></li>
+            <li><a href="testimonials.html" class="transition hover:text-cyan-200">Testimonials</a></li>
             <li><a href="contact.html" class="transition hover:text-cyan-200">Contact</a></li>
           </ul>
         </div>
         <div>
-          <h3 class="font-heading text-2xl font-bold text-white">Core Services</h3>
-          <ul class="mt-4 space-y-2 text-sm text-slate-400">
-            <li>Electrical Panel Manufacturing</li>
-            <li>Industrial Automation</li>
-            <li>Cable Laying and Tray Works</li>
-            <li>Government Tender Execution</li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="font-heading text-2xl font-bold text-white">Contact</h3>
-          <ul class="mt-4 space-y-2 text-sm text-slate-400">
-            <li><a href="tel:+919049276371" class="transition hover:text-cyan-200">+91 90492 76371</a></li>
-            <li><a href="mailto:santoshgroup96@gmail.com" class="transition hover:text-cyan-200">santoshgroup96@gmail.com</a></li>
-            <li>New DP Road, Kothrud, Pune 411038</li>
+          <h3 class="font-heading text-sm font-bold text-white uppercase tracking-[0.16em] mb-4">Contact Us</h3>
+          <ul class="space-y-3 text-sm text-slate-400">
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:+919049276371" class="transition hover:text-cyan-200">+91 90492 76371</a>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <a href="mailto:santoshgroup96@gmail.com" class="transition hover:text-cyan-200">santoshgroup96@gmail.com</a>
+            </li>
+            <li class="flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span>New DP Road, Kothrud,<br>Pune 411038</span>
+            </li>
           </ul>
         </div>
       </div>
-      <div class="mt-10 border-t border-blue-950/70 pt-5 text-xs text-slate-500">
-        <p>Copyright 2026 Santosh Group and Engineering. All rights reserved.</p>
+      <div class="mt-10 border-t border-blue-950/70 pt-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-slate-500">
+        <p>&copy; 2026 Santosh Group and Engineering. All rights reserved.</p>
+        <p class="text-slate-600">Est. 2020 &bull; Pune, Maharashtra &bull; Pan India Execution</p>
       </div>
     </div>
   </footer>

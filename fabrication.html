@@ -1,0 +1,424 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fabrication Division | Santosh Group</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              night: '#071223',
+              ink: '#12355d',
+              blue: '#2665ff',
+              cyan: '#1de7ff',
+              fog: '#f3f8ff'
+            }
+          },
+          boxShadow: {
+            soft: '0 16px 45px rgba(15, 23, 42, 0.10)',
+            brand: '0 20px 45px rgba(38, 101, 255, 0.35)'
+          },
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Poppins', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+      <a href="index.html" class="group flex items-center gap-3">
+        <span class="logo-shell"><img src="assets/LOGO.jpeg" alt="Santosh Group logo"></span>
+        <span class="hidden leading-tight sm:block">
+          <span class="font-heading text-2xl font-bold text-slate-900">Santosh Group</span>
+          <span class="block text-[0.65rem] uppercase tracking-[0.34em] text-slate-500">Engineering and Services</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-sm lg:flex">
+        <a class="nav-link" data-nav href="index.html">Home</a>
+        <a class="nav-link" data-nav href="about.html">About</a>
+        <a class="nav-link" data-nav href="testimonials.html">Testimonials</a>
+        <a class="nav-link" data-nav href="contact.html">Contact</a>
+      </nav>
+
+      <div class="hidden items-center gap-3 md:flex">
+        <a href="tel:+919049276371" class="rounded-full border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-700 transition hover:border-brand-blue hover:text-brand-ink">+91 90492 76371</a>
+        <a href="contact.html" class="brand-gradient rounded-full px-5 py-2 text-xs font-semibold text-white shadow-brand transition hover:scale-105">Get Quote</a>
+      </div>
+
+      <button id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" class="rounded-lg border border-slate-300 p-2 text-slate-700 lg:hidden">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white lg:hidden">
+      <div class="mx-auto max-w-7xl px-4 py-3 sm:px-6">
+        <a class="mobile-link" data-nav href="index.html">Home</a>
+        <a class="mobile-link" data-nav href="about.html">About</a>
+        <a class="mobile-link" data-nav href="testimonials.html">Testimonials</a>
+        <a class="mobile-link" data-nav href="contact.html">Contact</a>    </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="brand-grid relative overflow-hidden py-20 text-white">
+      <span class="hero-orb one"></span>
+      <span class="hero-orb two"></span>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <span class="badge-chip inline-flex rounded-full px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">Santosh Group — Division 02</span>
+        <h1 class="reveal mt-5 max-w-3xl font-heading text-5xl font-bold leading-tight sm:text-6xl">Fabrication <span class="brand-text">Division</span></h1>
+        <p class="reveal delay-1 mt-5 max-w-2xl text-base text-slate-200 sm:text-lg">Sheet metal fabrication, welding, CNC bending, cable trays, steel enclosures, panel bodies, powder coating, and custom structural fabrication for industrial requirements.</p>
+        <div class="reveal delay-2 mt-7 flex flex-wrap gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-cyan-100">
+          <span class="rounded-full border border-cyan-200/40 px-3 py-2">Products</span>
+          <span class="rounded-full border border-cyan-200/40 px-3 py-2">Clients</span>
+          <span class="rounded-full border border-cyan-200/40 px-3 py-2">Services</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRODUCTS SECTION ===================== -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="reveal mb-10">
+        <span class="div-section-tag fab-chip">Products</span>
+        <h2 class="font-heading text-4xl font-bold text-slate-900">Fabrication Products We Make</h2>
+        <p class="mt-3 max-w-2xl text-sm text-slate-600">All fabricated items are produced to customer drawings or standard specifications with quality checks at each stage.</p>
+      </div>
+
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- Product 1 — Cable Trays -->
+        <article class="section-card hover-lift reveal rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual cable tray product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 10h16M4 14h16M4 18h16"/></svg>
+            <span>Cable Tray — Product Photo</span>
+          </div>
+          <div class="p-6">
+            <span class="div-section-tag fab-chip text-[0.6rem] px-2 py-1">Tray</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">Cable Trays</h3>
+            <p class="mt-2 text-sm text-slate-600">Perforated and ladder-type MS/GI cable trays in standard and custom sizes for power, control, and data cable routing.</p>
+          </div>
+        </article>
+
+        <!-- Product 2 — Steel Enclosures -->
+        <article class="section-card hover-lift reveal delay-1 rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual steel enclosure product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+            <span>Steel Enclosure — Product Photo</span>
+          </div>
+          <div class="p-6">
+            <span class="div-section-tag fab-chip text-[0.6rem] px-2 py-1">Enclosure</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">Steel Enclosures</h3>
+            <p class="mt-2 text-sm text-slate-600">Sheet metal cabinets and enclosures for control panels, junction boxes, and outdoor electrical equipment mounting.</p>
+          </div>
+        </article>
+
+        <!-- Product 3 — Panel Bodies -->
+        <article class="section-card hover-lift reveal delay-2 rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual panel body product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+            <span>Panel Body — Product Photo</span>
+          </div>
+          <div class="p-6">
+            <span class="div-section-tag fab-chip text-[0.6rem] px-2 py-1">Panel</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">Control Panel Bodies</h3>
+            <p class="mt-2 text-sm text-slate-600">MS and SS control panel enclosures with gland plates, din rails, cable entry, and powder coated finish as per drawings.</p>
+          </div>
+        </article>
+
+        <!-- Product 4 — MS Structural Frames -->
+        <article class="section-card hover-lift reveal rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual structural frame product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16"/></svg>
+            <span>MS Frame — Product Photo</span>
+          </div>
+          <div class="p-6">
+            <span class="div-section-tag fab-chip text-[0.6rem] px-2 py-1">Structure</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">MS Structural Frames</h3>
+            <p class="mt-2 text-sm text-slate-600">Mild steel frames, stands, supports, and structures fabricated to drawing for machinery mounting and industrial applications.</p>
+          </div>
+        </article>
+
+        <!-- Product 5 — Industrial Racks -->
+        <article class="section-card hover-lift reveal delay-1 rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual rack product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16v2H4zM4 11h16v2H4zM4 16h16v2H4z"/></svg>
+            <span>Industrial Rack — Product Photo</span>
+          </div>
+          <div class="p-6">
+            <span class="div-section-tag fab-chip text-[0.6rem] px-2 py-1">Storage</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">Industrial Racks</h3>
+            <p class="mt-2 text-sm text-slate-600">Heavy-duty MS shelving racks, storage systems, and server room racks fabricated to specification with surface treatment.</p>
+          </div>
+        </article>
+
+        <!-- Product 6 — PLACEHOLDER -->
+        <article class="section-card hover-lift reveal delay-2 rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4v16m8-8H4"/></svg>
+            <span>Product Photo</span>
+          </div>
+          <div class="p-6 ph">
+            <!-- PLACEHOLDER: Add product name, category tag, and description -->
+            <span class="div-section-tag fab-chip text-[0.6rem] px-2 py-1">Product Category</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-400">Product Name Here</h3>
+            <p class="mt-2 text-sm text-slate-400">Add product description here. Describe the product specifications, use cases, and key features for the customer.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== CLIENTS SECTION ===================== -->
+    <section class="bg-slate-50/70 py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mb-10">
+          <span class="div-section-tag fab-chip">Clients</span>
+          <h2 class="font-heading text-4xl font-bold text-slate-900">Our Fabrication Clients</h2>
+          <p class="mt-3 max-w-2xl text-sm text-slate-600">Supplying cable trays, enclosures, and fabricated components to panel builders, contractors, and industrial companies.</p>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+
+          <!-- Client 1 — PLACEHOLDER -->
+          <div class="section-card reveal rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 2 — PLACEHOLDER -->
+          <div class="section-card reveal delay-1 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 3 — PLACEHOLDER -->
+          <div class="section-card reveal delay-2 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 4 — PLACEHOLDER -->
+          <div class="section-card reveal delay-3 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 5 — PLACEHOLDER -->
+          <div class="section-card reveal rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 6 — PLACEHOLDER -->
+          <div class="section-card reveal delay-1 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 7 — PLACEHOLDER -->
+          <div class="section-card reveal delay-2 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 8 — PLACEHOLDER -->
+          <div class="section-card reveal delay-3 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES SECTION ===================== -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="reveal mb-10">
+        <span class="div-section-tag fab-chip">Services</span>
+        <h2 class="font-heading text-4xl font-bold text-slate-900">Fabrication Services We Offer</h2>
+        <p class="mt-3 max-w-2xl text-sm text-slate-600">End-to-end metal fabrication services from raw material cutting to finished, coated, and assembled products.</p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+        <article class="section-card hover-lift reveal rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl fab-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fab-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Sheet Metal Fabrication</h3>
+          <p class="mt-3 text-sm text-slate-600">Precision cutting, punching, and forming of MS, GI, and SS sheets for enclosures, panels, and industrial components.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>Laser / plasma / shear cutting</li>
+            <li>CNC punching and forming</li>
+            <li>Custom sheet metal parts to drawing</li>
+          </ul>
+        </article>
+
+        <article class="section-card hover-lift reveal delay-1 rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl fab-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fab-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">MIG and TIG Welding</h3>
+          <p class="mt-3 text-sm text-slate-600">Industrial welding services for structural steel, MS frames, enclosures, and assemblies with dimensional accuracy.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>MIG welding for structural work</li>
+            <li>TIG welding for precision joints</li>
+            <li>Weld inspection and quality checks</li>
+          </ul>
+        </article>
+
+        <article class="section-card hover-lift reveal delay-2 rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl fab-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fab-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">CNC Bending and Cutting</h3>
+          <p class="mt-3 text-sm text-slate-600">Press brake bending and CNC cutting services for repeat production of sheet metal components to tight tolerances.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>CNC press brake bending</li>
+            <li>Plasma and laser cutting</li>
+            <li>Repeat production with jigs</li>
+          </ul>
+        </article>
+
+        <article class="section-card hover-lift reveal rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl fab-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fab-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Powder Coating and Painting</h3>
+          <p class="mt-3 text-sm text-slate-600">Surface finishing services including powder coating, epoxy painting, and zinc phosphate treatment for corrosion protection.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>Powder coating in RAL colors</li>
+            <li>Epoxy and enamel painting</li>
+            <li>Zinc phosphate pre-treatment</li>
+          </ul>
+        </article>
+
+        <article class="section-card hover-lift reveal delay-1 rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl fab-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fab-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Assembly and Testing</h3>
+          <p class="mt-3 text-sm text-slate-600">Complete assembly of fabricated components with dimension checks, fit testing, and pre-dispatch quality inspection.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>Sub-assembly and final assembly</li>
+            <li>Dimensional and fit verification</li>
+            <li>Pre-dispatch inspection report</li>
+          </ul>
+        </article>
+
+        <article class="section-card hover-lift reveal delay-2 rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl fab-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fab-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Custom Design Fabrication</h3>
+          <p class="mt-3 text-sm text-slate-600">Design-to-fabrication service where customer requirements are converted to detailed drawings and produced to specification.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>Concept to production drawing</li>
+            <li>Prototype and sample approval</li>
+            <li>Batch production with QC</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
+      <div class="cta-panel reveal rounded-3xl p-10 text-white shadow-soft">
+        <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">Fabrication Division</p>
+            <h2 class="mt-2 font-heading text-4xl font-bold">Need fabricated parts or assemblies?</h2>
+            <p class="mt-3 max-w-2xl text-sm text-slate-200">Share your drawings, quantity, and material requirements. We will provide a competitive quote with lead time.</p>
+          </div>
+          <a href="contact.html" class="brand-gradient inline-flex w-fit rounded-full px-6 py-3 text-sm font-semibold text-white shadow-brand transition hover:scale-105">Get a Quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-shell text-slate-300">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <div class="mb-4 flex items-center gap-3">
+            <span class="logo-shell"><img src="assets/LOGO.jpeg" alt="Santosh Group logo"></span>
+            <span class="font-heading text-2xl font-bold text-white">Santosh Group</span>
+          </div>
+          <p class="text-sm text-slate-400">Trusted electrical contractors and panel manufacturers serving industrial and infrastructure clients across India.</p>
+          <p class="mt-3 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">GSTIN: 27DZQPA0073M1Z3</p>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Divisions</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="electrical.html" class="transition hover:text-cyan-200">Electrical</a></li>
+            <li><a href="fabrication.html" class="transition hover:text-cyan-200">Fabrication</a></li>
+            <li><a href="civil.html" class="transition hover:text-cyan-200">Civil</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Quick Links</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="about.html" class="transition hover:text-cyan-200">About Us</a></li>
+            <li><a href="services.html" class="transition hover:text-cyan-200">Services</a></li>
+            <li><a href="projects.html" class="transition hover:text-cyan-200">Projects</a></li>
+            <li><a href="contact.html" class="transition hover:text-cyan-200">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Contact</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="tel:+919049276371" class="transition hover:text-cyan-200">+91 90492 76371</a></li>
+            <li><a href="mailto:santoshgroup96@gmail.com" class="transition hover:text-cyan-200">santoshgroup96@gmail.com</a></li>
+            <li>New DP Road, Kothrud, Pune 411038</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 border-t border-blue-950/70 pt-5 text-xs text-slate-500">
+        <p>Copyright 2026 Santosh Group and Engineering. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>

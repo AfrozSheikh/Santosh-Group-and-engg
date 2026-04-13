@@ -1,0 +1,424 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electrical Division | Santosh Group</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              night: '#071223',
+              ink: '#12355d',
+              blue: '#2665ff',
+              cyan: '#1de7ff',
+              fog: '#f3f8ff'
+            }
+          },
+          boxShadow: {
+            soft: '0 16px 45px rgba(15, 23, 42, 0.10)',
+            brand: '0 20px 45px rgba(38, 101, 255, 0.35)'
+          },
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Poppins', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+      <a href="index.html" class="group flex items-center gap-3">
+        <span class="logo-shell"><img src="assets/LOGO.jpeg" alt="Santosh Group logo"></span>
+        <span class="hidden leading-tight sm:block">
+          <span class="font-heading text-2xl font-bold text-slate-900">Santosh Group</span>
+          <span class="block text-[0.65rem] uppercase tracking-[0.34em] text-slate-500">Engineering and Services</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-sm lg:flex">
+        <a class="nav-link" data-nav href="index.html">Home</a>
+        <a class="nav-link" data-nav href="about.html">About</a>
+        <a class="nav-link" data-nav href="testimonials.html">Testimonials</a>
+        <a class="nav-link" data-nav href="contact.html">Contact</a>
+      </nav>
+
+      <div class="hidden items-center gap-3 md:flex">
+        <a href="tel:+919049276371" class="rounded-full border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-700 transition hover:border-brand-blue hover:text-brand-ink">+91 90492 76371</a>
+        <a href="contact.html" class="brand-gradient rounded-full px-5 py-2 text-xs font-semibold text-white shadow-brand transition hover:scale-105">Get Quote</a>
+      </div>
+
+      <button id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" class="rounded-lg border border-slate-300 p-2 text-slate-700 lg:hidden">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white lg:hidden">
+      <div class="mx-auto max-w-7xl px-4 py-3 sm:px-6">
+        <a class="mobile-link" data-nav href="index.html">Home</a>
+        <a class="mobile-link" data-nav href="about.html">About</a>
+        <a class="mobile-link" data-nav href="testimonials.html">Testimonials</a>
+        <a class="mobile-link" data-nav href="contact.html">Contact</a>    </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="brand-grid relative overflow-hidden py-20 text-white">
+      <span class="hero-orb one"></span>
+      <span class="hero-orb two"></span>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <span class="badge-chip inline-flex rounded-full px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">Santosh Group — Division 01</span>
+        <h1 class="reveal mt-5 max-w-3xl font-heading text-5xl font-bold leading-tight sm:text-6xl">Electrical <span class="brand-text">Division</span></h1>
+        <p class="reveal delay-1 mt-5 max-w-2xl text-base text-slate-200 sm:text-lg">Panel manufacturing, industrial wiring, automation systems, PLC/SCADA integration, design engineering, and government electrical works — all under one accountable team.</p>
+        <div class="reveal delay-2 mt-7 flex flex-wrap gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-cyan-100">
+          <span class="rounded-full border border-cyan-200/40 px-3 py-2">Products</span>
+          <span class="rounded-full border border-cyan-200/40 px-3 py-2">Clients</span>
+          <span class="rounded-full border border-cyan-200/40 px-3 py-2">Services</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRODUCTS SECTION ===================== -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="reveal mb-10">
+        <span class="div-section-tag elec-chip">Products</span>
+        <h2 class="font-heading text-4xl font-bold text-slate-900">Electrical Products We Manufacture</h2>
+        <p class="mt-3 max-w-2xl text-sm text-slate-600">All panels are custom-designed, fabricated, wired, tested, and delivered with full documentation and commissioning support.</p>
+      </div>
+
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- Product 1 — MCC Panel -->
+        <article class="section-card hover-lift reveal rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual MCC Panel product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+            <span>MCC Panel — Product Photo</span>
+          </div>
+          <div class="p-6">
+            <span class="div-section-tag elec-chip text-[0.6rem] px-2 py-1">Panel</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">MCC Panel</h3>
+            <p class="mt-2 text-sm text-slate-600">Motor Control Centre panels for industrial motor starting, protection, and control. Available in fixed and draw-out configurations.</p>
+          </div>
+        </article>
+
+        <!-- Product 2 — VFD Panel -->
+        <article class="section-card hover-lift reveal delay-1 rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual VFD Panel product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            <span>VFD Panel — Product Photo</span>
+          </div>
+          <div class="p-6">
+            <span class="div-section-tag elec-chip text-[0.6rem] px-2 py-1">Panel</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">VFD Drive Panel</h3>
+            <p class="mt-2 text-sm text-slate-600">Variable Frequency Drive panels for speed control of pumps, fans, compressors, and process motors with energy savings.</p>
+          </div>
+        </article>
+
+        <!-- Product 3 — APFC Panel -->
+        <article class="section-card hover-lift reveal delay-2 rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual APFC Panel product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+            <span>APFC Panel — Product Photo</span>
+          </div>
+          <div class="p-6">
+            <span class="div-section-tag elec-chip text-[0.6rem] px-2 py-1">Panel</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">APFC Panel</h3>
+            <p class="mt-2 text-sm text-slate-600">Automatic Power Factor Correction panels to improve power factor, reduce penalty, and optimize energy consumption.</p>
+          </div>
+        </article>
+
+        <!-- Product 4 — LT Distribution Panel -->
+        <article class="section-card hover-lift reveal rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual LT Panel product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/></svg>
+            <span>LT Panel — Product Photo</span>
+          </div>
+          <div class="p-6">
+            <span class="div-section-tag elec-chip text-[0.6rem] px-2 py-1">Panel</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">LT Distribution Panel</h3>
+            <p class="mt-2 text-sm text-slate-600">Low Tension distribution panels for power distribution in industrial plants, commercial buildings, and utility infrastructure.</p>
+          </div>
+        </article>
+
+        <!-- Product 5 — Distribution Board -->
+        <article class="section-card hover-lift reveal delay-1 rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual DB product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+            <span>Distribution Board — Product Photo</span>
+          </div>
+          <div class="p-6">
+            <span class="div-section-tag elec-chip text-[0.6rem] px-2 py-1">Panel</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-900">Distribution Board (DB)</h3>
+            <p class="mt-2 text-sm text-slate-600">Main and sub-distribution boards for residential, commercial, and light industrial load distribution applications.</p>
+          </div>
+        </article>
+
+        <!-- Product 6 — PLACEHOLDER -->
+        <article class="section-card hover-lift reveal delay-2 rounded-3xl overflow-hidden">
+          <div class="img-ph ph h-48" style="border-radius:0">
+            <!-- PLACEHOLDER: Replace with actual product photo -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4v16m8-8H4"/></svg>
+            <span>Product Photo</span>
+          </div>
+          <div class="p-6 ph">
+            <!-- PLACEHOLDER: Add product name, category tag, and description -->
+            <span class="div-section-tag elec-chip text-[0.6rem] px-2 py-1">Product Category</span>
+            <h3 class="mt-2 font-heading text-2xl font-bold text-slate-400">Product Name Here</h3>
+            <p class="mt-2 text-sm text-slate-400">Add product description here. Describe the product specifications, use cases, and key features for the customer.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===================== CLIENTS SECTION ===================== -->
+    <section class="bg-slate-50/70 py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal mb-10">
+          <span class="div-section-tag elec-chip">Clients</span>
+          <h2 class="font-heading text-4xl font-bold text-slate-900">Our Electrical Clients</h2>
+          <p class="mt-3 max-w-2xl text-sm text-slate-600">Trusted by manufacturers, institutions, and government bodies across India for panel supply, wiring, and automation work.</p>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+
+          <!-- Client 1 — PLACEHOLDER -->
+          <div class="section-card reveal rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 2 — PLACEHOLDER -->
+          <div class="section-card reveal delay-1 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 3 — PLACEHOLDER -->
+          <div class="section-card reveal delay-2 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 4 — PLACEHOLDER -->
+          <div class="section-card reveal delay-3 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 5 — PLACEHOLDER -->
+          <div class="section-card reveal rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 6 — PLACEHOLDER -->
+          <div class="section-card reveal delay-1 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 7 — PLACEHOLDER -->
+          <div class="section-card reveal delay-2 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+          <!-- Client 8 — PLACEHOLDER -->
+          <div class="section-card reveal delay-3 rounded-2xl p-5 ph">
+            <!-- PLACEHOLDER: Replace with actual client logo and name -->
+            <div class="client-logo-ph">Client Logo</div>
+            <h3 class="mt-4 font-heading text-xl font-bold text-slate-400">Client Name Here</h3>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES SECTION ===================== -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="reveal mb-10">
+        <span class="div-section-tag elec-chip">Services</span>
+        <h2 class="font-heading text-4xl font-bold text-slate-900">Electrical Services We Offer</h2>
+        <p class="mt-3 max-w-2xl text-sm text-slate-600">From design and manufacturing to installation and ongoing support — we cover the complete electrical project lifecycle.</p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+        <article class="section-card hover-lift reveal rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl elec-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 elec-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Panel Manufacturing</h3>
+          <p class="mt-3 text-sm text-slate-600">Custom design, fabrication, wiring, internal QC, and FAT for MCC, VFD, APFC, LT, DB, and feeder pillar panels.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>Panel architecture and component sizing</li>
+            <li>Internal wiring, labelling, and testing</li>
+            <li>Site erection and commissioning</li>
+          </ul>
+        </article>
+
+        <article class="section-card hover-lift reveal delay-1 rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl elec-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 elec-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Wiring and Erection</h3>
+          <p class="mt-3 text-sm text-slate-600">On-site electrical execution including cable trays, cable laying, switchboard installation, and light board work.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>Cable tray routing and support structures</li>
+            <li>Power and data cable pulling</li>
+            <li>Switchboard and panel erection</li>
+          </ul>
+        </article>
+
+        <article class="section-card hover-lift reveal delay-2 rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl elec-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 elec-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">PLC and SCADA Automation</h3>
+          <p class="mt-3 text-sm text-slate-600">Turnkey automation from control logic and HMI design to site integration, I/O checkout, and operator training.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>PLC programming and interlocking</li>
+            <li>HMI and SCADA visualization</li>
+            <li>Startup and commissioning support</li>
+          </ul>
+        </article>
+
+        <article class="section-card hover-lift reveal rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl elec-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 elec-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Design Engineering</h3>
+          <p class="mt-3 text-sm text-slate-600">EPLAN and AutoCAD Electrical schematics, SLDs, BOM outputs, cable schedules, and full panel documentation.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>Electrical schematics and SLD drawings</li>
+            <li>BOM and terminal plan outputs</li>
+            <li>Pneumatic and process documentation</li>
+          </ul>
+        </article>
+
+        <article class="section-card hover-lift reveal delay-1 rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl elec-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 elec-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Government Tender Works</h3>
+          <p class="mt-3 text-sm text-slate-600">Street lighting, transformer works, PWD projects, and public utility electrical packages with milestone reporting.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>Street lighting and pole installations</li>
+            <li>Transformer supply and erection</li>
+            <li>Compliance records and progress reporting</li>
+          </ul>
+        </article>
+
+        <article class="section-card hover-lift reveal delay-2 rounded-3xl p-7">
+          <div class="mb-4 h-10 w-10 rounded-xl elec-chip flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 elec-label" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Maintenance and AMC</h3>
+          <p class="mt-3 text-sm text-slate-600">Annual Maintenance Contracts and emergency breakdown support to minimize downtime and ensure system reliability.</p>
+          <ul class="mt-4 space-y-1.5 text-xs text-slate-500">
+            <li>Scheduled preventive maintenance</li>
+            <li>Emergency 24x7 breakdown response</li>
+            <li>Panel health checks and upgrades</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
+      <div class="cta-panel reveal rounded-3xl p-10 text-white shadow-soft">
+        <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">Electrical Division</p>
+            <h2 class="mt-2 font-heading text-4xl font-bold">Need an electrical quote for your project?</h2>
+            <p class="mt-3 max-w-2xl text-sm text-slate-200">Share your panel requirement, site conditions, or automation scope and we will prepare a practical proposal.</p>
+          </div>
+          <a href="contact.html" class="brand-gradient inline-flex w-fit rounded-full px-6 py-3 text-sm font-semibold text-white shadow-brand transition hover:scale-105">Get a Quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-shell text-slate-300">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <div class="mb-4 flex items-center gap-3">
+            <span class="logo-shell"><img src="assets/LOGO.jpeg" alt="Santosh Group logo"></span>
+            <span class="font-heading text-2xl font-bold text-white">Santosh Group</span>
+          </div>
+          <p class="text-sm text-slate-400">Trusted electrical contractors and panel manufacturers serving industrial and infrastructure clients across India.</p>
+          <p class="mt-3 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">GSTIN: 27DZQPA0073M1Z3</p>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Divisions</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="electrical.html" class="transition hover:text-cyan-200">Electrical</a></li>
+            <li><a href="fabrication.html" class="transition hover:text-cyan-200">Fabrication</a></li>
+            <li><a href="civil.html" class="transition hover:text-cyan-200">Civil</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Quick Links</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="about.html" class="transition hover:text-cyan-200">About Us</a></li>
+            <li><a href="services.html" class="transition hover:text-cyan-200">Services</a></li>
+            <li><a href="projects.html" class="transition hover:text-cyan-200">Projects</a></li>
+            <li><a href="contact.html" class="transition hover:text-cyan-200">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Contact</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="tel:+919049276371" class="transition hover:text-cyan-200">+91 90492 76371</a></li>
+            <li><a href="mailto:santoshgroup96@gmail.com" class="transition hover:text-cyan-200">santoshgroup96@gmail.com</a></li>
+            <li>New DP Road, Kothrud, Pune 411038</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 border-t border-blue-950/70 pt-5 text-xs text-slate-500">
+        <p>Copyright 2026 Santosh Group and Engineering. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
+</body>
+</html>
