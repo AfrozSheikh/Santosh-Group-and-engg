@@ -1,205 +1,230 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | Santosh Group & Engineering</title>
+  <title>Contact | Santosh Group and Engineering</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>body { font-family: 'Inter', sans-serif; }</style>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            'brand-navy': '#0a192f',
-            'brand-blue': '#2563eb',
+            brand: {
+              night: '#071223',
+              ink: '#12355d',
+              blue: '#2665ff',
+              cyan: '#1de7ff',
+              fog: '#f3f8ff'
+            }
+          },
+          boxShadow: {
+            soft: '0 16px 45px rgba(15, 23, 42, 0.10)',
+            brand: '0 20px 45px rgba(38, 101, 255, 0.35)'
+          },
+          fontFamily: {
+            heading: ['Rajdhani', 'sans-serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif']
           }
         }
       }
-    }
+    };
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
-<body class="bg-gray-50">
+<body>
+  <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+      <a href="index.html" class="group flex items-center gap-3">
+        <span class="logo-shell"><img src="assets/LOGO.jpeg" alt="Santosh Group and Engineering logo"></span>
+        <span class="hidden leading-tight sm:block">
+          <span class="font-heading text-2xl font-bold text-slate-900">Santosh Group</span>
+          <span class="block text-[0.65rem] uppercase tracking-[0.34em] text-slate-500">Engineering and Services</span>
+        </span>
+      </a>
 
-<!-- Header (same) -->
-<header class="bg-white shadow-sm sticky top-0 z-50">
-  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex justify-between items-center py-4">
-      <div class="flex items-center">
-        <span class="text-2xl font-bold text-brand-navy">SANTOSH GROUP</span>
-        <span class="ml-2 text-sm font-medium text-gray-500 hidden sm:block">& ENGINEERING</span>
-      </div>
-      <nav class="hidden md:flex space-x-8">
-        <a href="index.html" class="text-gray-700 hover:text-brand-blue">Home</a>
-        <a href="about.html" class="text-gray-700 hover:text-brand-blue">About</a>
-        <a href="services.html" class="text-gray-700 hover:text-brand-blue">Services</a>
-        <a href="projects.html" class="text-gray-700 hover:text-brand-blue">Projects</a>
-        <a href="testimonials.html" class="text-gray-700 hover:text-brand-blue">Testimonials</a>
-        <a href="contact.html" class="text-brand-navy font-medium hover:text-brand-blue">Contact</a>
+      <nav class="hidden items-center gap-6 text-sm lg:flex">
+        <a class="nav-link" data-nav href="index.html">Home</a>
+        <a class="nav-link" data-nav href="about.html">About</a>
+        <a class="nav-link" data-nav href="services.html">Services</a>
+        <a class="nav-link" data-nav href="projects.html">Projects</a>
+        <a class="nav-link" data-nav href="testimonials.html">Testimonials</a>
+        <a class="nav-link" data-nav href="contact.html">Contact</a>
       </nav>
-      <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+      <div class="hidden items-center gap-3 md:flex">
+        <a href="tel:+919049276371" class="rounded-full border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-700 transition hover:border-brand-blue hover:text-brand-ink">+91 90492 76371</a>
+        <a href="contact.html" class="brand-gradient rounded-full px-5 py-2 text-xs font-semibold text-white shadow-brand transition hover:scale-105">Get Quote</a>
+      </div>
+
+      <button id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" class="rounded-lg border border-slate-300 p-2 text-slate-700 lg:hidden">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
       </button>
     </div>
-  </div>
-  <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
-    <div class="container mx-auto px-4 py-3 flex flex-col space-y-3">
-      <a href="index.html" class="text-gray-700">Home</a>
-      <a href="about.html" class="text-gray-700">About</a>
-      <a href="services.html" class="text-gray-700">Services</a>
-      <a href="projects.html" class="text-gray-700">Projects</a>
-      <a href="testimonials.html" class="text-gray-700">Testimonials</a>
-      <a href="contact.html" class="text-brand-navy font-medium">Contact</a>
+
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white lg:hidden">
+      <div class="mx-auto max-w-7xl px-4 py-3 sm:px-6">
+        <a class="mobile-link" data-nav href="index.html">Home</a>
+        <a class="mobile-link" data-nav href="about.html">About</a>
+        <a class="mobile-link" data-nav href="services.html">Services</a>
+        <a class="mobile-link" data-nav href="projects.html">Projects</a>
+        <a class="mobile-link" data-nav href="testimonials.html">Testimonials</a>
+        <a class="mobile-link" data-nav href="contact.html">Contact</a>
+      </div>
     </div>
-  </div>
-</header>
+  </header>
 
-<!-- Page Header -->
-<section class="bg-brand-navy text-white py-16">
-  <div class="container mx-auto px-4">
-    <h1 class="text-4xl md:text-5xl font-bold mb-4">Get in Touch</h1>
-    <p class="text-xl text-gray-300">We're here to help with your electrical needs</p>
-  </div>
-</section>
+  <main>
+    <section class="brand-grid relative overflow-hidden py-20 text-white">
+      <span class="hero-orb one"></span>
+      <span class="hero-orb two"></span>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <p class="reveal text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">Contact Us</p>
+        <h1 class="reveal delay-1 mt-4 max-w-3xl font-heading text-4xl font-bold leading-tight sm:text-5xl">Let Us Plan Your Next Electrical Project</h1>
+        <p class="reveal delay-2 mt-5 max-w-3xl text-base text-slate-200 sm:text-lg">Share your scope, timeline, and location. Our team will connect with a practical execution proposal.</p>
+      </div>
+    </section>
 
-<!-- Contact Info & Form -->
-<section class="py-16 bg-white">
-  <div class="container mx-auto px-4">
-    <div class="grid md:grid-cols-2 gap-12">
-      <!-- Left: Contact Details -->
-      <div>
-        <h2 class="text-2xl font-bold text-brand-navy mb-6">Contact Information</h2>
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="grid gap-6 md:grid-cols-3">
+        <article class="section-card reveal rounded-3xl p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Phone</p>
+          <h2 class="mt-2 font-heading text-3xl font-bold text-slate-900">+91 90492 76371</h2>
+          <p class="mt-2 text-sm text-slate-600">Sales, service support, and emergency assistance.</p>
+        </article>
+        <article class="section-card reveal delay-1 rounded-3xl p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Email</p>
+          <h2 class="mt-2 font-heading text-3xl font-bold text-slate-900">santoshgroup96@gmail.com</h2>
+          <p class="mt-2 text-sm text-slate-600">Send RFQ documents or technical requirement details.</p>
+        </article>
+        <article class="section-card reveal delay-2 rounded-3xl p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Location</p>
+          <h2 class="mt-2 font-heading text-3xl font-bold text-slate-900">Pune, Maharashtra</h2>
+          <p class="mt-2 text-sm text-slate-600">Factory and registered office support with Pan India deployment.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-[1.05fr_1fr]">
+        <div class="section-card reveal rounded-3xl p-7 sm:p-8">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Send Inquiry</p>
+          <h2 class="mt-2 font-heading text-4xl font-bold text-slate-900">Tell us what you need</h2>
+          <form action="#" method="post" class="mt-6 space-y-4">
+            <div>
+              <label for="name" class="mb-1 block text-sm font-semibold text-slate-700">Full Name</label>
+              <input id="name" name="name" type="text" required class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm outline-none transition focus:border-brand-blue focus:ring-2 focus:ring-blue-100">
+            </div>
+            <div>
+              <label for="email" class="mb-1 block text-sm font-semibold text-slate-700">Email</label>
+              <input id="email" name="email" type="email" required class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm outline-none transition focus:border-brand-blue focus:ring-2 focus:ring-blue-100">
+            </div>
+            <div>
+              <label for="phone" class="mb-1 block text-sm font-semibold text-slate-700">Phone</label>
+              <input id="phone" name="phone" type="tel" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm outline-none transition focus:border-brand-blue focus:ring-2 focus:ring-blue-100">
+            </div>
+            <div>
+              <label for="service" class="mb-1 block text-sm font-semibold text-slate-700">Service Type</label>
+              <select id="service" name="service" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm outline-none transition focus:border-brand-blue focus:ring-2 focus:ring-blue-100">
+                <option>Electrical Panel Manufacturing</option>
+                <option>Industrial Automation</option>
+                <option>Cable Laying and Tray Work</option>
+                <option>Government Tender Work</option>
+                <option>Residential or Commercial Wiring</option>
+                <option>Other Requirement</option>
+              </select>
+            </div>
+            <div>
+              <label for="message" class="mb-1 block text-sm font-semibold text-slate-700">Project Details</label>
+              <textarea id="message" name="message" rows="5" required class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm outline-none transition focus:border-brand-blue focus:ring-2 focus:ring-blue-100"></textarea>
+            </div>
+            <button type="submit" class="brand-gradient w-full rounded-xl px-6 py-3 text-sm font-semibold text-white shadow-brand transition hover:scale-[1.01]">Submit Inquiry</button>
+          </form>
+        </div>
+
         <div class="space-y-6">
-          <div class="flex items-start">
-            <span class="text-2xl mr-4">📞</span>
-            <div>
-              <h4 class="font-semibold">Sales & Support</h4>
-              <p class="text-gray-700">+91 90492 76371</p>
-              <p class="text-gray-700">+91 90492 76371 (Alternate)</p>
-            </div>
-          </div>
-          <div class="flex items-start">
-            <span class="text-2xl mr-4">✉️</span>
-            <div>
-              <h4 class="font-semibold">Email</h4>
-              <p class="text-gray-700">santoshgroup96@gmail.com</p>
-            </div>
-          </div>
-          <div class="flex items-start">
-            <span class="text-2xl mr-4">📍</span>
-            <div>
-              <h4 class="font-semibold">Factory</h4>
-              <p class="text-gray-700">NEW DP ROAD NEAR BY ASHISH GARDAN KOTHRUD, PUNE-411038</p>
-            </div>
-          </div>
-          <div class="flex items-start">
-            <span class="text-2xl mr-4">🏢</span>
-            <div>
-              <h4 class="font-semibold">Registered Office</h4>
-              <p class="text-gray-700">SIDDHIVINAYAK RESIDENCY NEAR BY BH PETROL PUMP, BHUGAO, CHANDANI CHOUK, PUNE</p>
-            </div>
-          </div>
-          <div class="pt-4 border-t">
-            <h4 class="font-semibold mb-2">Key Contacts</h4>
-            <p class="text-gray-700"><strong>Mr. Santosh Awghade</strong> – Managing Director</p>
-            <p class="text-gray-700"><strong>Mr. Akash Ghadge</strong> – Project Manager</p>
-          </div>
-          <div class="pt-2">
-            <p class="text-sm text-gray-500">GSTIN: 27DZQPA0073M1Z3 | ESIC: 3300160570000699 | PF: PUPUN3908275000</p>
-          </div>
+          <article class="section-card reveal delay-1 rounded-3xl p-7">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Factory</p>
+            <h3 class="mt-2 font-heading text-3xl font-bold text-slate-900">Kothrud Unit</h3>
+            <p class="mt-3 text-sm text-slate-600">New DP Road, near Ashish Garden, Kothrud, Pune 411038</p>
+          </article>
+          <article class="section-card reveal delay-2 rounded-3xl p-7">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Registered Office</p>
+            <h3 class="mt-2 font-heading text-3xl font-bold text-slate-900">Bhugao Office</h3>
+            <p class="mt-3 text-sm text-slate-600">Siddhivinayak Residency, near BH Petrol Pump, Bhugao, Chandani Chowk, Pune</p>
+          </article>
+          <article class="section-card reveal delay-3 rounded-3xl p-7">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Compliance IDs</p>
+            <p class="mt-3 text-sm text-slate-600">GSTIN: 27DZQPA0073M1Z3</p>
+            <p class="text-sm text-slate-600">ESIC: 3300160570000699</p>
+            <p class="text-sm text-slate-600">PF: PUPUN3908275000</p>
+          </article>
         </div>
       </div>
-      <!-- Right: Contact Form -->
-      <div>
-        <h2 class="text-2xl font-bold text-brand-navy mb-6">Send Us a Message</h2>
-        <form action="#" method="POST" class="space-y-5">
-          <div>
-            <label class="block text-sm font-medium text-gray-700 mb-1">Full Name *</label>
-            <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent">
-          </div>
-          <div>
-            <label class="block text-sm font-medium text-gray-700 mb-1">Email *</label>
-            <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent">
-          </div>
-          <div>
-            <label class="block text-sm font-medium text-gray-700 mb-1">Phone</label>
-            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent">
-          </div>
-          <div>
-            <label class="block text-sm font-medium text-gray-700 mb-1">Service Interested In</label>
-            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue">
-              <option>Electrical Panel Manufacturing</option>
-              <option>Industrial Automation</option>
-              <option>Cable Laying & Tray</option>
-              <option>Government Tender Work</option>
-              <option>Residential Wiring</option>
-              <option>Other</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-sm font-medium text-gray-700 mb-1">Message *</label>
-            <textarea rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent"></textarea>
-          </div>
-          <button type="submit" class="bg-brand-blue hover:bg-blue-700 text-white font-semibold py-3 px-8 rounded-lg transition">Send Message</button>
-        </form>
-      </div>
-    </div>
-    <!-- Map Placeholder -->
-    <div class="mt-16">
-      <div class="bg-gray-200 h-80 rounded-lg flex items-center justify-center text-gray-500">
-        <span>📍 Google Map Placeholder – Replace with actual iframe</span>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- Footer (same) -->
-<footer class="bg-gray-900 text-gray-400 py-12">
-  <div class="container mx-auto px-4">
-    <div class="grid md:grid-cols-4 gap-8">
-      <div>
-        <h4 class="text-white text-lg font-semibold mb-4">Santosh Group & Engineering</h4>
-        <p class="text-sm">Leading electrical contractors & panel manufacturers since 2020.</p>
-        <p class="text-sm mt-2">GST: 27DZQPA0073M1Z3</p>
+    <section class="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
+      <div class="section-card reveal overflow-hidden rounded-3xl">
+        <iframe
+          title="Santosh Group and Engineering Location"
+          src="https://www.google.com/maps?q=Kothrud%20Pune%20411038&output=embed"
+          loading="lazy"
+          class="h-[24rem] w-full border-0"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
       </div>
-      <div>
-        <h4 class="text-white text-lg font-semibold mb-4">Quick Links</h4>
-        <ul class="space-y-2 text-sm">
-          <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
-          <li><a href="services.html" class="hover:text-white transition">Services</a></li>
-          <li><a href="projects.html" class="hover:text-white transition">Projects</a></li>
-          <li><a href="testimonials.html" class="hover:text-white transition">Testimonials</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4 class="text-white text-lg font-semibold mb-4">Services</h4>
-        <ul class="space-y-2 text-sm">
-          <li>Electrical Panel Manufacturing</li>
-          <li>Industrial Automation</li>
-          <li>Cable Laying & Tray Work</li>
-          <li>Residential/Commercial Wiring</li>
-        </ul>
-      </div>
-      <div>
-        <h4 class="text-white text-lg font-semibold mb-4">Contact</h4>
-        <p class="text-sm">📞 +91 90492 76371</p>
-        <p class="text-sm">✉️ santoshgroup96@gmail.com</p>
-        <p class="text-sm mt-2">📍 Pune, Maharashtra, India</p>
-      </div>
-    </div>
-    <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm">
-      <p>&copy; 2025 Santosh Group & Engineering. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
+    </section>
+  </main>
 
-<script>
-  document.getElementById('mobile-menu-btn').addEventListener('click', function() {
-    document.getElementById('mobile-menu').classList.toggle('hidden');
-  });
-</script>
+  <footer class="footer-shell text-slate-300">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <div class="mb-4 flex items-center gap-3">
+            <span class="logo-shell"><img src="assets/LOGO.jpeg" alt="Santosh Group and Engineering logo"></span>
+            <span class="font-heading text-2xl font-bold text-white">Santosh Group</span>
+          </div>
+          <p class="text-sm text-slate-400">Trusted electrical contractors and panel manufacturers serving industrial and infrastructure clients across India.</p>
+          <p class="mt-3 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">GSTIN: 27DZQPA0073M1Z3</p>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Quick Links</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="about.html" class="transition hover:text-cyan-200">About Us</a></li>
+            <li><a href="services.html" class="transition hover:text-cyan-200">Services</a></li>
+            <li><a href="projects.html" class="transition hover:text-cyan-200">Projects</a></li>
+            <li><a href="contact.html" class="transition hover:text-cyan-200">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Core Services</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li>Electrical Panel Manufacturing</li>
+            <li>Industrial Automation</li>
+            <li>Cable Laying and Tray Works</li>
+            <li>Government Tender Execution</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Contact</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="tel:+919049276371" class="transition hover:text-cyan-200">+91 90492 76371</a></li>
+            <li><a href="mailto:santoshgroup96@gmail.com" class="transition hover:text-cyan-200">santoshgroup96@gmail.com</a></li>
+            <li>New DP Road, Kothrud, Pune 411038</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 border-t border-blue-950/70 pt-5 text-xs text-slate-500">
+        <p>Copyright 2026 Santosh Group and Engineering. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/site.js"></script>
 </body>
 </html>

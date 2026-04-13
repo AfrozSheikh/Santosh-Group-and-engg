@@ -1,195 +1,260 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Santosh Group & Engineering | Electrical & Civil Contractors</title>
-  <!-- Tailwind + Google Fonts -->
+  <title>Santosh Group and Engineering | Electrical and Civil Contractors</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>body { font-family: 'Inter', sans-serif; }</style>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            'brand-navy': '#0a192f',
-            'brand-blue': '#2563eb',
+            brand: {
+              night: '#071223',
+              ink: '#12355d',
+              blue: '#2665ff',
+              cyan: '#1de7ff',
+              fog: '#f3f8ff'
+            }
+          },
+          boxShadow: {
+            soft: '0 16px 45px rgba(15, 23, 42, 0.10)',
+            brand: '0 20px 45px rgba(38, 101, 255, 0.35)'
+          },
+          fontFamily: {
+            heading: ['Rajdhani', 'sans-serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif']
           }
         }
       }
-    }
+    };
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
-<body class="bg-gray-50">
+<body>
+  <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+      <a href="index.html" class="group flex items-center gap-3">
+        <span class="logo-shell"><img src="assets/LOGO.jpeg" alt="Santosh Group and Engineering logo"></span>
+        <span class="hidden leading-tight sm:block">
+          <span class="font-heading text-2xl font-bold text-slate-900">Santosh Group</span>
+          <span class="block text-[0.65rem] uppercase tracking-[0.34em] text-slate-500">Engineering and Services</span>
+        </span>
+      </a>
 
-<!-- Header (identical across all pages) -->
-<header class="bg-white shadow-sm sticky top-0 z-50">
-  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex justify-between items-center py-4">
-      <!-- Logo / Company Name -->
-      <div class="flex items-center">
-        <span class="text-2xl font-bold text-brand-navy">SANTOSH GROUP</span>
-        <span class="ml-2 text-sm font-medium text-gray-500 hidden sm:block">& ENGINEERING</span>
-      </div>
-      <!-- Desktop Navigation -->
-      <nav class="hidden md:flex space-x-8">
-        <a href="index.html" class="text-brand-navy font-medium hover:text-brand-blue">Home</a>
-        <a href="about.html" class="text-gray-700 hover:text-brand-blue">About</a>
-        <a href="services.html" class="text-gray-700 hover:text-brand-blue">Services</a>
-        <a href="projects.html" class="text-gray-700 hover:text-brand-blue">Projects</a>
-        <a href="testimonials.html" class="text-gray-700 hover:text-brand-blue">Testimonials</a>
-        <a href="contact.html" class="text-gray-700 hover:text-brand-blue">Contact</a>
+      <nav class="hidden items-center gap-6 text-sm lg:flex">
+        <a class="nav-link" data-nav href="index.html">Home</a>
+        <a class="nav-link" data-nav href="about.html">About</a>
+        <a class="nav-link" data-nav href="services.html">Services</a>
+        <a class="nav-link" data-nav href="projects.html">Projects</a>
+        <a class="nav-link" data-nav href="testimonials.html">Testimonials</a>
+        <a class="nav-link" data-nav href="contact.html">Contact</a>
       </nav>
-      <!-- Mobile menu button -->
-      <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+      <div class="hidden items-center gap-3 md:flex">
+        <a href="tel:+919049276371" class="rounded-full border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-700 transition hover:border-brand-blue hover:text-brand-ink">+91 90492 76371</a>
+        <a href="contact.html" class="brand-gradient rounded-full px-5 py-2 text-xs font-semibold text-white shadow-brand transition hover:scale-105">Get Quote</a>
+      </div>
+
+      <button id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" class="rounded-lg border border-slate-300 p-2 text-slate-700 lg:hidden">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
       </button>
     </div>
-  </div>
-  <!-- Mobile Menu (hidden by default) -->
-  <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
-    <div class="container mx-auto px-4 py-3 flex flex-col space-y-3">
-      <a href="index.html" class="text-brand-navy font-medium">Home</a>
-      <a href="about.html" class="text-gray-700">About</a>
-      <a href="services.html" class="text-gray-700">Services</a>
-      <a href="projects.html" class="text-gray-700">Projects</a>
-      <a href="testimonials.html" class="text-gray-700">Testimonials</a>
-      <a href="contact.html" class="text-gray-700">Contact</a>
-    </div>
-  </div>
-</header>
 
-<!-- Hero Section -->
-<section class="bg-gradient-to-br from-brand-navy to-gray-800 text-white">
-  <div class="container mx-auto px-4 py-16 md:py-24 lg:py-32">
-    <div class="flex flex-col md:flex-row items-center">
-      <div class="md:w-1/2 mb-10 md:mb-0">
-        <span class="inline-block px-3 py-1 bg-brand-blue text-white text-sm font-semibold rounded-full mb-4">Since 2020</span>
-        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4">
-          Manufacturer · Supply · Services
-        </h1>
-        <p class="text-xl text-gray-300 mb-8">
-          Leading electrical contractors & panel manufacturers serving all India.
-        </p>
-        <div class="flex flex-wrap gap-4">
-          <a href="contact.html" class="bg-brand-blue hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition">Get a Quote</a>
-          <a href="services.html" class="border border-white hover:bg-white hover:text-brand-navy text-white font-semibold py-3 px-6 rounded-lg transition">Our Services</a>
+    <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white lg:hidden">
+      <div class="mx-auto max-w-7xl px-4 py-3 sm:px-6">
+        <a class="mobile-link" data-nav href="index.html">Home</a>
+        <a class="mobile-link" data-nav href="about.html">About</a>
+        <a class="mobile-link" data-nav href="services.html">Services</a>
+        <a class="mobile-link" data-nav href="projects.html">Projects</a>
+        <a class="mobile-link" data-nav href="testimonials.html">Testimonials</a>
+        <a class="mobile-link" data-nav href="contact.html">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="brand-grid relative overflow-hidden text-white">
+      <span class="hero-orb one"></span>
+      <span class="hero-orb two"></span>
+      <div class="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 lg:grid-cols-2 lg:items-center lg:px-8 lg:py-28">
+        <div class="reveal">
+          <span class="badge-chip inline-flex rounded-full px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">Since 2020 | Pan India Execution</span>
+          <h1 class="mt-6 font-heading text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
+            Built Around the
+            <span class="brand-text">SG Standard</span>
+            for Industrial Electrical Systems
+          </h1>
+          <p class="mt-6 max-w-xl text-base text-slate-200 sm:text-lg">
+            We design, manufacture, and deploy high-performance panels, automation systems, and complete electrical infrastructure for factories, institutions, and government projects.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="services.html" class="brand-gradient rounded-full px-6 py-3 text-sm font-semibold text-white shadow-brand transition hover:scale-105">Explore Services</a>
+            <a href="projects.html" class="rounded-full border border-white/45 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white hover:text-slate-900">View Projects</a>
+          </div>
+          <div class="mt-8 flex flex-wrap gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-cyan-100">
+            <span class="rounded-full border border-cyan-200/40 px-3 py-2">MCC and VFD Panels</span>
+            <span class="rounded-full border border-cyan-200/40 px-3 py-2">SCADA Integration</span>
+            <span class="rounded-full border border-cyan-200/40 px-3 py-2">Govt Tender Works</span>
+          </div>
         </div>
-        <!-- Emergency contact -->
-        <div class="mt-8 flex items-center text-sm">
-          <span class="bg-red-600 w-3 h-3 rounded-full mr-2"></span>
-          <span>24/7 Emergency: <a href="tel:+919049276371" class="underline">+91 90492 76371</a></span>
+
+        <div class="reveal delay-1">
+          <div class="rounded-3xl border border-white/20 bg-white/10 p-5 shadow-soft backdrop-blur">
+            <img src="https://images.unsplash.com/photo-1581092335871-4c7b80e83b7f?w=900&auto=format&fit=crop" alt="Electrical panel manufacturing unit" class="h-64 w-full rounded-2xl object-cover sm:h-72">
+            <div class="mt-5 grid gap-3 sm:grid-cols-2">
+              <div class="stat-pill rounded-2xl p-3 text-slate-900">
+                <p class="font-heading text-2xl font-bold">200+</p>
+                <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-600">Projects Delivered</p>
+              </div>
+              <div class="stat-pill rounded-2xl p-3 text-slate-900">
+                <p class="font-heading text-2xl font-bold">24x7</p>
+                <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-600">Service Support</p>
+              </div>
+              <div class="stat-pill rounded-2xl p-3 text-slate-900">
+                <p class="font-heading text-2xl font-bold">GST</p>
+                <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-600">Registered</p>
+              </div>
+              <div class="stat-pill rounded-2xl p-3 text-slate-900">
+                <p class="font-heading text-2xl font-bold">All India</p>
+                <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-600">Execution Reach</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="md:w-1/2">
-        <img src="https://images.unsplash.com/photo-1581092335871-4c7b80e83b7f?w=800&auto=format&fit=crop" 
-             alt="Electrical panel manufacturing" 
-             class="rounded-lg shadow-2xl object-cover w-full h-80 md:h-96">
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- Trust Badges -->
-<section class="py-12 bg-white">
-  <div class="container mx-auto px-4">
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-      <div><span class="text-3xl font-bold text-brand-blue">5+</span><p class="text-gray-600">Years Experience</p></div>
-      <div><span class="text-3xl font-bold text-brand-blue">200+</span><p class="text-gray-600">Projects Completed</p></div>
-      <div><span class="text-3xl font-bold text-brand-blue">All India</span><p class="text-gray-600">Service Coverage</p></div>
-      <div><span class="text-3xl font-bold text-brand-blue">ISO</span><p class="text-gray-600">Certified Processes</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- Core Services Preview -->
-<section class="py-16 bg-gray-50">
-  <div class="container mx-auto px-4">
-    <h2 class="text-3xl font-bold text-center text-brand-navy mb-4">Our Core Expertise</h2>
-    <p class="text-gray-600 text-center max-w-2xl mx-auto mb-12">Comprehensive electrical and civil solutions under one roof</p>
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
-        <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
-          <svg class="w-8 h-8 text-brand-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+    <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="grid gap-5 md:grid-cols-3">
+        <div class="section-card reveal rounded-3xl p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Core Capability</p>
+          <h2 class="mt-3 font-heading text-3xl font-bold text-slate-900">Panel Manufacturing</h2>
+          <p class="mt-3 text-sm text-slate-600">MCC, VFD, APFC, LT, DB, and feeder pillar panel fabrication with full testing and commissioning.</p>
         </div>
-        <h3 class="text-xl font-semibold mb-2">Electrical Panels</h3>
-        <p class="text-gray-600">VFD, MCC, APFC, LT Panels – design, manufacturing & installation.</p>
-      </div>
-      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
-        <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
-          <svg class="w-8 h-8 text-brand-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 13v2m6-2v2M5 9h2m10 0h2M5 15h2m10 0h2M5 5h14a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"/></svg>
+        <div class="section-card reveal delay-1 rounded-3xl p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Automation</p>
+          <h2 class="mt-3 font-heading text-3xl font-bold text-slate-900">PLC and SCADA</h2>
+          <p class="mt-3 text-sm text-slate-600">Turnkey automation architecture from controls logic and HMI design to site integration and training.</p>
         </div>
-        <h3 class="text-xl font-semibold mb-2">Automation</h3>
-        <p class="text-gray-600">PLC, SCADA, HMI integration, turnkey industrial automation projects.</p>
-      </div>
-      <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
-        <div class="w-14 h-14 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
-          <svg class="w-8 h-8 text-brand-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+        <div class="section-card reveal delay-2 rounded-3xl p-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Execution</p>
+          <h2 class="mt-3 font-heading text-3xl font-bold text-slate-900">Liaising and Site Works</h2>
+          <p class="mt-3 text-sm text-slate-600">Cable trays, cable laying, CCTV, illumination, and full electrical erection for industrial and commercial sites.</p>
         </div>
-        <h3 class="text-xl font-semibold mb-2">Civil & Govt Tenders</h3>
-        <p class="text-gray-600">Street lighting, transformer supply, cable laying & PWD projects.</p>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+      <div class="reveal mb-10 flex flex-col gap-3">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Why Teams Choose Us</p>
+        <h2 class="font-heading text-4xl font-bold text-slate-900">Engineering Depth With Field Discipline</h2>
+      </div>
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <article class="section-card hover-lift reveal rounded-3xl p-6">
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Design Office</h3>
+          <p class="mt-3 text-sm text-slate-600">EPLAN and AutoCAD schematics, SLDs, BOM outputs, and panel documentation.</p>
+        </article>
+        <article class="section-card hover-lift reveal delay-1 rounded-3xl p-6">
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Site Team</h3>
+          <p class="mt-3 text-sm text-slate-600">Experienced technicians for installations, testing, safety validation, and handover.</p>
+        </article>
+        <article class="section-card hover-lift reveal delay-2 rounded-3xl p-6">
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Govt Projects</h3>
+          <p class="mt-3 text-sm text-slate-600">Streetlights, transformer works, and PWD renovation execution with milestone reporting.</p>
+        </article>
+        <article class="section-card hover-lift reveal delay-3 rounded-3xl p-6">
+          <h3 class="font-heading text-2xl font-bold text-slate-900">Rapid Support</h3>
+          <p class="mt-3 text-sm text-slate-600">Fast emergency response and maintenance support to reduce downtime risk.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
+      <div class="section-card reveal rounded-3xl p-8 sm:p-10">
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-ink">Project Lifecycle</p>
+            <h2 class="font-heading text-4xl font-bold text-slate-900">One Team From Concept to Support</h2>
+          </div>
+          <p class="max-w-xl text-sm text-slate-600">Every project follows a seven-stage framework that keeps schedule, quality, and safety visible at each milestone.</p>
+        </div>
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-7">
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 text-center"><p class="font-heading text-3xl text-brand-blue">01</p><p class="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Plan</p></div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 text-center"><p class="font-heading text-3xl text-brand-blue">02</p><p class="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Define</p></div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 text-center"><p class="font-heading text-3xl text-brand-blue">03</p><p class="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Design</p></div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 text-center"><p class="font-heading text-3xl text-brand-blue">04</p><p class="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Build</p></div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 text-center"><p class="font-heading text-3xl text-brand-blue">05</p><p class="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Test</p></div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 text-center"><p class="font-heading text-3xl text-brand-blue">06</p><p class="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Deploy</p></div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-4 text-center"><p class="font-heading text-3xl text-brand-blue">07</p><p class="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500">Support</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
+      <div class="cta-panel reveal rounded-3xl p-10 text-white shadow-soft">
+        <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">Ready to Collaborate</p>
+            <h2 class="mt-2 font-heading text-4xl font-bold">Build your next electrical project with SG</h2>
+            <p class="mt-3 max-w-2xl text-sm text-slate-200">Share your requirement and we will provide a practical proposal with scope, timeline, and implementation support.</p>
+          </div>
+          <a href="contact.html" class="brand-gradient inline-flex w-fit rounded-full px-6 py-3 text-sm font-semibold text-white shadow-brand transition hover:scale-105">Talk to Our Team</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-shell text-slate-300">
+    <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <div class="mb-4 flex items-center gap-3">
+            <span class="logo-shell"><img src="assets/LOGO.jpeg" alt="Santosh Group and Engineering logo"></span>
+            <span class="font-heading text-2xl font-bold text-white">Santosh Group</span>
+          </div>
+          <p class="text-sm text-slate-400">Trusted electrical contractors and panel manufacturers serving industrial and infrastructure clients across India.</p>
+          <p class="mt-3 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">GSTIN: 27DZQPA0073M1Z3</p>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Quick Links</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="about.html" class="transition hover:text-cyan-200">About Us</a></li>
+            <li><a href="services.html" class="transition hover:text-cyan-200">Services</a></li>
+            <li><a href="projects.html" class="transition hover:text-cyan-200">Projects</a></li>
+            <li><a href="contact.html" class="transition hover:text-cyan-200">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Core Services</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li>Electrical Panel Manufacturing</li>
+            <li>Industrial Automation</li>
+            <li>Cable Laying and Tray Works</li>
+            <li>Government Tender Execution</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-heading text-2xl font-bold text-white">Contact</h3>
+          <ul class="mt-4 space-y-2 text-sm text-slate-400">
+            <li><a href="tel:+919049276371" class="transition hover:text-cyan-200">+91 90492 76371</a></li>
+            <li><a href="mailto:santoshgroup96@gmail.com" class="transition hover:text-cyan-200">santoshgroup96@gmail.com</a></li>
+            <li>New DP Road, Kothrud, Pune 411038</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 border-t border-blue-950/70 pt-5 text-xs text-slate-500">
+        <p>Copyright 2026 Santosh Group and Engineering. All rights reserved.</p>
       </div>
     </div>
-  </div>
-</section>
+  </footer>
 
-<!-- CTA Section -->
-<section class="py-16 bg-brand-navy text-white">
-  <div class="container mx-auto px-4 text-center">
-    <h2 class="text-3xl font-bold mb-4">Need a reliable electrical partner?</h2>
-    <p class="text-gray-300 mb-8 max-w-2xl mx-auto">From panel manufacturing to complete industrial wiring, we deliver quality and safety.</p>
-    <a href="contact.html" class="inline-block bg-white text-brand-navy font-semibold py-3 px-8 rounded-lg hover:bg-gray-100 transition">Contact Us Today</a>
-  </div>
-</section>
-
-<!-- Footer (identical across pages) -->
-<footer class="bg-gray-900 text-gray-400 py-12">
-  <div class="container mx-auto px-4">
-    <div class="grid md:grid-cols-4 gap-8">
-      <div>
-        <h4 class="text-white text-lg font-semibold mb-4">Santosh Group & Engineering</h4>
-        <p class="text-sm">Leading electrical contractors & panel manufacturers since 2020.</p>
-        <p class="text-sm mt-2">GST: 27DZQPA0073M1Z3</p>
-      </div>
-      <div>
-        <h4 class="text-white text-lg font-semibold mb-4">Quick Links</h4>
-        <ul class="space-y-2 text-sm">
-          <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
-          <li><a href="services.html" class="hover:text-white transition">Services</a></li>
-          <li><a href="projects.html" class="hover:text-white transition">Projects</a></li>
-          <li><a href="testimonials.html" class="hover:text-white transition">Testimonials</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4 class="text-white text-lg font-semibold mb-4">Services</h4>
-        <ul class="space-y-2 text-sm">
-          <li>Electrical Panel Manufacturing</li>
-          <li>Industrial Automation</li>
-          <li>Cable Laying & Tray Work</li>
-          <li>Residential/Commercial Wiring</li>
-        </ul>
-      </div>
-      <div>
-        <h4 class="text-white text-lg font-semibold mb-4">Contact</h4>
-        <p class="text-sm">📞 +91 90492 76371</p>
-        <p class="text-sm">✉️ santoshgroup96@gmail.com</p>
-        <p class="text-sm mt-2">📍 Pune, Maharashtra, India</p>
-      </div>
-    </div>
-    <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm">
-      <p>&copy; 2025 Santosh Group & Engineering. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
-
-<script>
-  // Mobile menu toggle
-  const btn = document.getElementById('mobile-menu-btn');
-  const menu = document.getElementById('mobile-menu');
-  btn.addEventListener('click', () => menu.classList.toggle('hidden'));
-</script>
+  <script src="assets/site.js"></script>
 </body>
 </html>
