@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --brand-cyan: #1de7ff;
   --brand-blue: #2665ff;
   --brand-night: #071223;
@@ -208,10 +208,12 @@ h6,
 }
 
 @keyframes drift {
+
   0%,
   100% {
     transform: translateY(0px);
   }
+
   50% {
     transform: translateY(-14px);
   }
@@ -221,6 +223,7 @@ h6,
   from {
     transform: rotate(0deg);
   }
+
   to {
     transform: rotate(360deg);
   }
@@ -397,25 +400,55 @@ h6,
 
 /* ===== DIVISION ACCENT COLORS ===== */
 /* Electrical — blue */
-.elec-label  { color: #2665ff; }
-.elec-bar    { background: linear-gradient(105deg, #1de7ff, #2665ff); }
-.elec-chip   { background: #eff5ff; color: #2665ff; border: 1px solid rgba(38,101,255,0.22); }
+.elec-label {
+  color: #2665ff;
+}
+
+.elec-bar {
+  background: linear-gradient(105deg, #1de7ff, #2665ff);
+}
+
+.elec-chip {
+  background: #eff5ff;
+  color: #2665ff;
+  border: 1px solid rgba(38, 101, 255, 0.22);
+}
 
 /* Fabrication — orange */
-.fab-label   { color: #ea580c; }
-.fab-bar     { background: linear-gradient(105deg, #fdba74, #ea580c); }
-.fab-chip    { background: #fff7ed; color: #ea580c; border: 1px solid rgba(234,88,12,0.22); }
+.fab-label {
+  color: #ea580c;
+}
+
+.fab-bar {
+  background: linear-gradient(105deg, #fdba74, #ea580c);
+}
+
+.fab-chip {
+  background: #fff7ed;
+  color: #ea580c;
+  border: 1px solid rgba(234, 88, 12, 0.22);
+}
 
 /* Civil — green */
-.civil-label { color: #16a34a; }
-.civil-bar   { background: linear-gradient(105deg, #86efac, #16a34a); }
-.civil-chip  { background: #f0fdf4; color: #16a34a; border: 1px solid rgba(22,163,74,0.22); }
+.civil-label {
+  color: #16a34a;
+}
+
+.civil-bar {
+  background: linear-gradient(105deg, #86efac, #16a34a);
+}
+
+.civil-chip {
+  background: #f0fdf4;
+  color: #16a34a;
+  border: 1px solid rgba(22, 163, 74, 0.22);
+}
 
 /* ===== DIVISION CARD (homepage) ===== */
 .division-card {
-  background: rgba(255,255,255,0.95);
-  border: 1px solid rgba(148,163,184,0.28);
-  box-shadow: 0 16px 45px rgba(15,23,42,0.08);
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  box-shadow: 0 16px 45px rgba(15, 23, 42, 0.08);
   transition: transform 0.35s ease, box-shadow 0.35s ease;
   overflow: hidden;
   text-decoration: none;
@@ -426,7 +459,7 @@ h6,
 
 .division-card:hover {
   transform: translateY(-10px);
-  box-shadow: 0 28px 55px rgba(15,23,42,0.15);
+  box-shadow: 0 28px 55px rgba(15, 23, 42, 0.15);
 }
 
 .div-top-bar {

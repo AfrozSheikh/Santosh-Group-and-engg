@@ -1,4 +1,4 @@
-﻿(function () {
+(function () {
   var currentPage = window.location.pathname.split('/').pop() || 'index.html';
 
   document.querySelectorAll('[data-nav]').forEach(function (link) {
