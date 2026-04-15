@@ -260,6 +260,7 @@ h6,
 }
 
 .nav-dropdown-btn {
+  position: relative;
   background: none;
   border: none;
   cursor: pointer;
@@ -274,8 +275,32 @@ h6,
   font-family: 'Poppins', sans-serif;
 }
 
+.nav-dropdown-btn::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -0.35rem;
+  width: 100%;
+  height: 2px;
+  background-image: linear-gradient(105deg, var(--brand-cyan), var(--brand-blue));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
 .nav-dropdown-btn:hover {
   color: #12355d;
+}
+
+.nav-dropdown-btn:hover::after,
+.nav-dropdown-btn.is-active::after,
+.nav-dropdown-wrap:hover .nav-dropdown-btn::after,
+.nav-dropdown-wrap:focus-within .nav-dropdown-btn::after {
+  transform: scaleX(1);
+}
+
+.nav-dropdown-btn.is-active {
+  color: #0b2f74;
 }
 
 .nav-dropdown-arrow {
@@ -293,9 +318,13 @@ h6,
   transform: rotate(180deg);
 }
 
+.nav-dropdown-wrap:focus-within .nav-dropdown-arrow {
+  transform: rotate(180deg);
+}
+
 .nav-dropdown-menu {
   position: absolute;
-  top: calc(100% + 12px);
+  top: calc(100% + 8px);
   left: 50%;
   transform: translateX(-50%) translateY(-6px);
   background: white;
@@ -310,7 +339,22 @@ h6,
   z-index: 200;
 }
 
+.nav-dropdown-menu::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -8px;
+  height: 8px;
+}
+
 .nav-dropdown-wrap:hover .nav-dropdown-menu {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+
+.nav-dropdown-wrap:focus-within .nav-dropdown-menu {
   opacity: 1;
   pointer-events: auto;
   transform: translateX(-50%) translateY(0);
@@ -333,6 +377,11 @@ h6,
   color: #12355d;
 }
 
+.nav-dropdown-item.is-active {
+  background: #eff6ff;
+  color: #0b2f74;
+}
+
 .mobile-section-label {
   display: block;
   padding: 0.55rem 0 0.3rem;
@@ -341,6 +390,10 @@ h6,
   text-transform: uppercase;
   letter-spacing: 0.22em;
   color: #94a3b8;
+}
+
+.mobile-section-label.is-active {
+  color: #0b2f74;
 }
 
 .mobile-sub-link {
@@ -355,6 +408,10 @@ h6,
 .mobile-sub-link:last-of-type {
   border-bottom: 1px solid rgba(148, 163, 184, 0.22);
   margin-bottom: 0.2rem;
+}
+
+.mobile-sub-link.is-active {
+  color: #0b2f74;
 }
 
 /* ===== PLACEHOLDER INDICATOR ===== */

@@ -51,6 +51,17 @@
       <nav class="hidden items-center gap-6 text-sm lg:flex">
         <a class="nav-link" data-nav href="index.html">Home</a>
         <a class="nav-link" data-nav href="about.html">About</a>
+        <div class="nav-dropdown-wrap">
+          <button class="nav-dropdown-btn" data-nav-group="divisions" type="button">
+            Divisions
+            <span class="nav-dropdown-arrow"></span>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a class="nav-dropdown-item" data-nav href="electrical.html">Electrical</a>
+            <a class="nav-dropdown-item" data-nav href="fabrication.html">Fabrication</a>
+            <a class="nav-dropdown-item" data-nav href="civil.html">Civil</a>
+          </div>
+        </div>
         <a class="nav-link" data-nav href="testimonials.html">Testimonials</a>
         <a class="nav-link" data-nav href="contact.html">Contact</a>
       </nav>
@@ -71,8 +82,13 @@
       <div class="mx-auto max-w-7xl px-4 py-3 sm:px-6">
         <a class="mobile-link" data-nav href="index.html">Home</a>
         <a class="mobile-link" data-nav href="about.html">About</a>
+        <span class="mobile-section-label" data-nav-group="divisions">Divisions</span>
+        <a class="mobile-sub-link" data-nav href="electrical.html">Electrical</a>
+        <a class="mobile-sub-link" data-nav href="fabrication.html">Fabrication</a>
+        <a class="mobile-sub-link" data-nav href="civil.html">Civil</a>
         <a class="mobile-link" data-nav href="testimonials.html">Testimonials</a>
-        <a class="mobile-link" data-nav href="contact.html">Contact</a>    </div>
+        <a class="mobile-link" data-nav href="contact.html">Contact</a>
+      </div>
     </div>
   </header>
 
@@ -82,7 +98,7 @@
       <span class="hero-orb one"></span>
       <span class="hero-orb two"></span>
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <span class="badge-chip inline-flex rounded-full px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">Santosh Group — Division 02</span>
+        <span class="badge-chip inline-flex rounded-full px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-100">Santosh Group â€” Division 02</span>
         <h1 class="reveal mt-5 max-w-3xl font-heading text-5xl font-bold leading-tight sm:text-6xl">Fabrication <span class="brand-text">Division</span></h1>
         <p class="reveal delay-1 mt-5 max-w-2xl text-base text-slate-200 sm:text-lg">Sheet metal fabrication, welding, CNC bending, cable trays, steel enclosures, panel bodies, powder coating, and custom structural fabrication for industrial requirements.</p>
         <div class="reveal delay-2 mt-7 flex flex-wrap gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-cyan-100">
@@ -103,12 +119,12 @@
 
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 
-        <!-- Product 1 — Cable Trays -->
+        <!-- Product 1 â€” Cable Trays -->
         <article class="section-card hover-lift reveal rounded-3xl overflow-hidden">
           <div class="img-ph ph h-48" style="border-radius:0">
             <!-- PLACEHOLDER: Replace with actual cable tray product photo -->
             <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 10h16M4 14h16M4 18h16"/></svg>
-            <span>Cable Tray — Product Photo</span>
+            <span>Cable Tray â€” Product Photo</span>
           </div>
           <div class="p-6">
             <span class="div-section-tag fab-chip text-[0.6rem] px-2 py-1">Tray</span>
@@ -117,12 +133,12 @@
           </div>
         </article>
 
-        <!-- Product 2 — Steel Enclosures -->
+        <!-- Product 2 â€” Steel Enclosures -->
         <article class="section-card hover-lift reveal delay-1 rounded-3xl overflow-hidden">
           <div class="img-ph ph h-48" style="border-radius:0">
             <!-- PLACEHOLDER: Replace with actual steel enclosure product photo -->
             <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
-            <span>Steel Enclosure — Product Photo</span>
+            <span>Steel Enclosure â€” Product Photo</span>
           </div>
           <div class="p-6">
             <span class="div-section-tag fab-chip text-[0.6rem] px-2 py-1">Enclosure</span>
@@ -131,12 +147,12 @@
           </div>
         </article>
 
-        <!-- Product 3 — Panel Bodies -->
+        <!-- Product 3 â€” Panel Bodies -->
         <article class="section-card hover-lift reveal delay-2 rounded-3xl overflow-hidden">
           <div class="img-ph ph h-48" style="border-radius:0">
             <!-- PLACEHOLDER: Replace with actual panel body product photo -->
             <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
-            <span>Panel Body — Product Photo</span>
+            <span>Panel Body â€” Product Photo</span>
           </div>
           <div class="p-6">
             <span class="div-section-tag fab-chip text-[0.6rem] px-2 py-1">Panel</span>
@@ -145,12 +161,12 @@
           </div>
         </article>
 
-        <!-- Product 4 — MS Structural Frames -->
+        <!-- Product 4 â€” MS Structural Frames -->
         <article class="section-card hover-lift reveal rounded-3xl overflow-hidden">
           <div class="img-ph ph h-48" style="border-radius:0">
             <!-- PLACEHOLDER: Replace with actual structural frame product photo -->
             <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16"/></svg>
-            <span>MS Frame — Product Photo</span>
+            <span>MS Frame â€” Product Photo</span>
           </div>
           <div class="p-6">
             <span class="div-section-tag fab-chip text-[0.6rem] px-2 py-1">Structure</span>
@@ -159,12 +175,12 @@
           </div>
         </article>
 
-        <!-- Product 5 — Industrial Racks -->
+        <!-- Product 5 â€” Industrial Racks -->
         <article class="section-card hover-lift reveal delay-1 rounded-3xl overflow-hidden">
           <div class="img-ph ph h-48" style="border-radius:0">
             <!-- PLACEHOLDER: Replace with actual rack product photo -->
             <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16v2H4zM4 11h16v2H4zM4 16h16v2H4z"/></svg>
-            <span>Industrial Rack — Product Photo</span>
+            <span>Industrial Rack â€” Product Photo</span>
           </div>
           <div class="p-6">
             <span class="div-section-tag fab-chip text-[0.6rem] px-2 py-1">Storage</span>
@@ -173,7 +189,7 @@
           </div>
         </article>
 
-        <!-- Product 6 — PLACEHOLDER -->
+        <!-- Product 6 â€” PLACEHOLDER -->
         <article class="section-card hover-lift reveal delay-2 rounded-3xl overflow-hidden">
           <div class="img-ph ph h-48" style="border-radius:0">
             <!-- PLACEHOLDER: Replace with actual product photo -->
@@ -202,7 +218,7 @@
 
         <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
 
-          <!-- Client 1 — PLACEHOLDER -->
+          <!-- Client 1 â€” PLACEHOLDER -->
           <div class="section-card reveal rounded-2xl p-5 ph">
             <!-- PLACEHOLDER: Replace with actual client logo and name -->
             <div class="client-logo-ph">Client Logo</div>
@@ -210,7 +226,7 @@
             <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
           </div>
 
-          <!-- Client 2 — PLACEHOLDER -->
+          <!-- Client 2 â€” PLACEHOLDER -->
           <div class="section-card reveal delay-1 rounded-2xl p-5 ph">
             <!-- PLACEHOLDER: Replace with actual client logo and name -->
             <div class="client-logo-ph">Client Logo</div>
@@ -218,7 +234,7 @@
             <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
           </div>
 
-          <!-- Client 3 — PLACEHOLDER -->
+          <!-- Client 3 â€” PLACEHOLDER -->
           <div class="section-card reveal delay-2 rounded-2xl p-5 ph">
             <!-- PLACEHOLDER: Replace with actual client logo and name -->
             <div class="client-logo-ph">Client Logo</div>
@@ -226,7 +242,7 @@
             <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
           </div>
 
-          <!-- Client 4 — PLACEHOLDER -->
+          <!-- Client 4 â€” PLACEHOLDER -->
           <div class="section-card reveal delay-3 rounded-2xl p-5 ph">
             <!-- PLACEHOLDER: Replace with actual client logo and name -->
             <div class="client-logo-ph">Client Logo</div>
@@ -234,7 +250,7 @@
             <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
           </div>
 
-          <!-- Client 5 — PLACEHOLDER -->
+          <!-- Client 5 â€” PLACEHOLDER -->
           <div class="section-card reveal rounded-2xl p-5 ph">
             <!-- PLACEHOLDER: Replace with actual client logo and name -->
             <div class="client-logo-ph">Client Logo</div>
@@ -242,7 +258,7 @@
             <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
           </div>
 
-          <!-- Client 6 — PLACEHOLDER -->
+          <!-- Client 6 â€” PLACEHOLDER -->
           <div class="section-card reveal delay-1 rounded-2xl p-5 ph">
             <!-- PLACEHOLDER: Replace with actual client logo and name -->
             <div class="client-logo-ph">Client Logo</div>
@@ -250,7 +266,7 @@
             <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
           </div>
 
-          <!-- Client 7 — PLACEHOLDER -->
+          <!-- Client 7 â€” PLACEHOLDER -->
           <div class="section-card reveal delay-2 rounded-2xl p-5 ph">
             <!-- PLACEHOLDER: Replace with actual client logo and name -->
             <div class="client-logo-ph">Client Logo</div>
@@ -258,7 +274,7 @@
             <p class="mt-1 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">Industry / Sector</p>
           </div>
 
-          <!-- Client 8 — PLACEHOLDER -->
+          <!-- Client 8 â€” PLACEHOLDER -->
           <div class="section-card reveal delay-3 rounded-2xl p-5 ph">
             <!-- PLACEHOLDER: Replace with actual client logo and name -->
             <div class="client-logo-ph">Client Logo</div>
